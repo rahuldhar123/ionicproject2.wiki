@@ -77,13 +77,20 @@ Then Apk file is generated and it is installed in an android device
 **Contributions**
 **Rahul Dhamerla**
 1.Setup Ionic Project 
+
 2.Register page and logic 
-3.Added Firebase Configuration 
+
+3.Added Firebase Configuration
+ 
 4.Documentation 
 
 **Teja Devarapalli**
-1.Created and implemented login pages. 
+1.Created and implemented login pages.
+ 
 2.Saving registration details in Firebase. 
+
 3.Validating user login details. 
+
 4.Created home page and implemented ionic cordova camera plugin. 
+
 5.Saving the pictures in Firebase real time database. 
