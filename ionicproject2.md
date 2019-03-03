@@ -11,5 +11,21 @@
 3.Save the results obtained from the step -2 into any of the cloud services like firebase Real Time Database/storage to the user’s respective account such that when he login again it should display the previously stored data. 
 4.Deploy the application to Web/Android/Ionic. 
 
-**Requirements: **
+**Requirements**
 HTML5,CSS3,TypeScript,Webstorm,Ionic Lab, Google Firebase
+
+**Implementation**: 
+1.Creating an ionic project by using below commands: 
+On placing command prompt on project directory. 
+Command to create an ionic project: ionic start appname tabs  
+blank sidemenu 
+Please use the below commands: 
+ionic cordova build android
+
+2.We have setup a camera feature on the home page. So, initially we have to install app on the mobile. 
+3.For storing the date firebase storage is used. Firebase is installed by running the below command: 
+npm install firebase angularfire2 –save 
+4. We have created an account on Firebase and from Firebase console we get the configurations with registered API key. 
+
+**Register**: 
+This is the open page after installing the application on android device. This helps the user to register with the required details. After registering with the details the credentials are stored in firebase real time database. 
