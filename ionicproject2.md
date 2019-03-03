@@ -35,3 +35,4 @@ npm install firebase angularfire2 –save
 
 **Register**: 
 This is the open page after installing the application on android device. This helps the user to register with the required details. After registering with the details the credentials are stored in firebase real time database. 
+
