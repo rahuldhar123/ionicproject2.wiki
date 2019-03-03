@@ -37,3 +37,14 @@ npm install firebase angularfire2 –save
 This is the open page after installing the application on android device. This helps the user to register with the required details. After registering with the details the credentials are stored in firebase real time database. 
 ![](https://raw.githubusercontent.com/rahuldhar123/ionicproject2/master/source/Registerpage.jpeg)
 
+**Login**:
+Once the users registered the details, then will be able to sign in with the email and password used while setting up the account. After login the home page is displayed where we have an option to take pictures. These pictures are saved in Google Firebase real time database.
+![](https://raw.githubusercontent.com/rahuldhar123/ionicproject2/master/source/Loginpage.jpeg)
+![](https://raw.githubusercontent.com/rahuldhar123/ionicproject2/master/source/camera.jpeg)
+![](https://raw.githubusercontent.com/rahuldhar123/ionicproject2/master/source/Picture.jpeg)
+
+After finishing the project, we ran below commands: 
+Ionic cordova build android 
+Then Apk file is generated and it is installed in an android device
+![](https://raw.githubusercontent.com/rahuldhar123/ionicproject2/master/source/Application.jpeg)
+
