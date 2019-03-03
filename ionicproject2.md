@@ -48,3 +48,42 @@ Ionic cordova build android
 Then Apk file is generated and it is installed in an android device
 ![](https://raw.githubusercontent.com/rahuldhar123/ionicproject2/master/source/Application.jpeg)
 
+**Source code**:
+**firebase.service.ts**:
+![](https://raw.githubusercontent.com/rahuldhar123/ionicproject2/master/source/firebaseservice.PNG)
+
+**homepage.html**:
+![](https://raw.githubusercontent.com/rahuldhar123/ionicproject2/master/source/home_html.PNG)
+
+**homepage.ts**:
+![](https://raw.githubusercontent.com/rahuldhar123/ionicproject2/master/source/home_ts.PNG)
+
+**Loginpage.html**
+![](https://raw.githubusercontent.com/rahuldhar123/ionicproject2/master/source/login_html.PNG)
+
+**Loginpage.ts**
+![](https://raw.githubusercontent.com/rahuldhar123/ionicproject2/master/source/login_ts.PNG)
+
+**Registerpage.html**
+![](https://raw.githubusercontent.com/rahuldhar123/ionicproject2/master/source/register_htm%3B.PNG)
+
+**Registerpage.ts**
+![](https://raw.githubusercontent.com/rahuldhar123/ionicproject2/master/source/register_ts.PNG)
+
+**Firebase storage**
+![](https://raw.githubusercontent.com/rahuldhar123/ionicproject2/master/source/firestore.PNG)
+![](https://raw.githubusercontent.com/rahuldhar123/ionicproject2/master/source/firebaseauth.PNG)
+
+**Contributions**
+**Rahul Dhamerla**
+1.Setup Ionic Project 
+2.Register page and logic 
+3.Added Firebase Configuration 
+4.Documentation 
+
+**Teja Devarapalli**
+1.Created and implemented login pages. 
+2.Saving registration details in Firebase. 
+3.Validating user login details. 
+4.Created home page and implemented ionic cordova camera plugin. 
+5.Saving the pictures in Firebase real time database. 
